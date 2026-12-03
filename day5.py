@@ -26,3 +26,6 @@ fruits.append("strawberry")
 print(fruits)
 fruits.insert(4,"Cherry")
 print(fruits)
+
+
+print('2026/12/03')
